@@ -82,7 +82,7 @@ export const Finale: React.FC<FinaleProps> = ({
 
       {/* Celebration Typography */}
       <div className="w-full max-w-2xl flex flex-col items-center justify-center gap-4 relative z-20">
-        
+
         {/* Bouquet container floating */}
         <motion.div
           animate={{
@@ -98,7 +98,7 @@ export const Finale: React.FC<FinaleProps> = ({
         >
           {/* Backlight glow */}
           <div className="absolute w-44 h-44 rounded-full bg-gold/10 blur-3xl animate-pulse" />
-          
+
           <div className="relative w-60 h-60 flex items-center justify-center">
             {/* Layered bouquet layout - exact layout from BouquetFormation */}
             <div className="absolute w-20 h-20 -top-6 left-20 z-20">
@@ -134,11 +134,11 @@ export const Finale: React.FC<FinaleProps> = ({
               </defs>
               {/* Stem bouquet bundle */}
               <path d="M 45,72 L 40,95 M 50,72 L 50,97 M 55,72 L 60,95" stroke="#31572c" strokeWidth="4.5" strokeLinecap="round" />
-              
+
               {/* Tied ribbon knot and bows */}
               <path d="M 50,74 C 40,74 38,62 46,67 C 48,68 50,72 50,74 C 50,72 52,68 54,67 C 62,62 60,74 50,74 Z" fill="url(#goldRibbonFinale)" stroke="#aa8c2c" strokeWidth="0.5" />
               <path d="M 38,76 C 45,76 55,76 62,76 C 58,74 42,74 38,76 Z" fill="url(#goldRibbonFinale)" stroke="#aa8c2c" strokeWidth="0.5" />
-              
+
               {/* Hanging tails */}
               <path d="M 46,74 Q 38,88 34,92" fill="none" stroke="url(#goldRibbonFinale)" strokeWidth="3" strokeLinecap="round" />
               <path d="M 54,74 Q 62,88 66,92" fill="none" stroke="url(#goldRibbonFinale)" strokeWidth="3" strokeLinecap="round" />
@@ -152,7 +152,7 @@ export const Finale: React.FC<FinaleProps> = ({
           transition={{ duration: 1.2, ease: 'easeOut' }}
           className="font-cinzel text-xl sm:text-2xl md:text-4xl text-gold font-bold tracking-widest text-shadow-gold-bright uppercase"
         >
-          Advance Happiest birthady
+          Advance Happiest birthday
         </motion.h2>
 
         {/* Recipient's Name */}
